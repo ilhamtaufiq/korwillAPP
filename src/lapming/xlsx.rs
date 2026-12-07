@@ -38,18 +38,18 @@ const KOL_MINGGU: [(&str, &str, &str, f64); 28] = [
     ("Dana Minggu Lalu (Rp)", "Y", "#,##0", 16.0),
     ("Dana Minggu Ini (Rp)", "Z", "#,##0", 16.0),
     ("Dana Kumulatif (Rp)", "AA", "#,##0", 16.0),
-    ("Keuangan Minggu Lalu", "AB", "0.00%", 11.0),
-    ("Keuangan Minggu Ini", "AC", "0.00%", 11.0),
-    ("Keuangan Kumulatif", "AD", "0.00%", 11.0),
-    ("Fisik Minggu Lalu", "AE", "0.00%", 10.0),
+    ("Keuangan Minggu Lalu", "AB", "0.0%", 11.0),
+    ("Keuangan Minggu Ini", "AC", "0.0%", 11.0),
+    ("Keuangan Kumulatif", "AD", "0.0%", 11.0),
+    ("Fisik Minggu Lalu", "AE", "0.0%", 10.0),
     ("Fisik Minggu Ini", "AF", "0.00%", 10.0),
-    ("Fisik Kumulatif", "AG", "0.00%", 10.0),
+    ("Fisik Kumulatif", "AG", "0.0%", 10.0),
     ("Target Kurva S", "AH", "0.00%", 10.0),
-    ("Deviasi", "AI", "+0.00%;-0.00%;0.00%", 10.0),
+    ("Deviasi", "AI", "+0.0%;-0.0%;0.0%", 10.0),
 ];
 
 const RPF: &str = "[$Rp-421]#,##0;\\([$Rp-421]#,##0\\);\"-\"";
-const PF: &str = "0.00%;\\(0.00%\\);\"-\"";
+const PF: &str = "0.0%;\\(0.0%\\);\"-\"";
 const AKHIR: u32 = 80;
 
 fn serial(d: NaiveDate) -> f64 {
